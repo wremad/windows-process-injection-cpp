@@ -11,9 +11,6 @@ This repo contains raw, straightforward code written for educational purposes so
 1. Compile any `.cpp` file on **Windows (x64)** using Visual Studio (MSVC) or `cl.exe`.
 2. Open a target process (e.g., `notepad.exe`) and note its **PID**.
 3. Run the executable:
-   ```cmd
-   injection.exe <PID>
-   ```
 
 ## Credits
 * Based on lessons from the **CPIA** course.
